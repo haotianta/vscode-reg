@@ -1,0 +1,7 @@
+[package]
+name = "vscode-reg"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+common-context-menu-reg = { path="../common-context-menu-reg"}
